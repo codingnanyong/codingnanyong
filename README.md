@@ -36,11 +36,11 @@
 ## 📝 Latest Posts
 
 <!-- BLOG-POST-LIST:START -->
+- **[Codigdex #03 — Accessibility: More Than One Way In](https://medium.com/@codingnanyong/codigdex-03-accessibility-more-than-one-way-in-c5093d842a35?source=rss-f49d4fac340b------2)** <sub>Medium</sub>
+- **[코딩 도감 #03 — 접근성, 같은 페이지에 닿는 여러 길](https://velog.io/@codingnanyong/%EC%BD%94%EB%94%A9-%EB%8F%84%EA%B0%90-03-%EC%A0%91%EA%B7%BC%EC%84%B1-%EA%B0%99%EC%9D%80-%ED%8E%98%EC%9D%B4%EC%A7%80%EC%97%90-%EB%8B%BF%EB%8A%94-%EC%97%AC%EB%9F%AC-%EA%B8%B8)** <sub>Velog</sub>
 - **[Codigdex #03 — Media Queries: When the Viewport Narrows](https://medium.com/@codingnanyong/codigdex-03-media-queries-when-the-viewport-narrows-99c46898d838?source=rss-f49d4fac340b------2)** <sub>Medium</sub>
 - **[코딩 도감 #03 — 미디어 쿼리, 화면이 좁아지면](https://velog.io/@codingnanyong/%EC%BD%94%EB%94%A9-%EB%8F%84%EA%B0%90-03-%EB%AF%B8%EB%94%94%EC%96%B4-%EC%BF%BC%EB%A6%AC-%ED%99%94%EB%A9%B4%EC%9D%B4-%EC%A2%81%EC%95%84%EC%A7%80%EB%A9%B4)** <sub>Velog</sub>
-- **[Codigdex #03 — The Cascade: Which CSS Declaration Wins?](https://medium.com/@codingnanyong/codigdex-03-the-cascade-which-css-declaration-wins-fa7a1024a405?source=rss-f49d4fac340b------2)** <sub>Medium</sub>
-- **[코딩 도감 #03 — 캐스케이드, 어떤 CSS가 남을까](https://velog.io/@codingnanyong/%EC%BD%94%EB%94%A9-%EB%8F%84%EA%B0%90-03-%EC%BA%90%EC%8A%A4%EC%BC%80%EC%9D%B4%EB%93%9C-%EC%96%B4%EB%96%A4-CSS%EA%B0%80-%EB%82%A8%EC%9D%84%EA%B9%8C)** <sub>Velog</sub>
-- **[Codigdex #03 — The Box Model: Four Layers of the Style Shell](https://medium.com/@codingnanyong/codigdex-03-the-box-model-four-layers-of-the-style-shell-2f95b94228d8?source=rss-f49d4fac340b------2)** <sub>Medium</sub><!-- BLOG-POST-LIST:END -->
+- **[Codigdex #03 — The Cascade: Which CSS Declaration Wins?](https://medium.com/@codingnanyong/codigdex-03-the-cascade-which-css-declaration-wins-fa7a1024a405?source=rss-f49d4fac340b------2)** <sub>Medium</sub><!-- BLOG-POST-LIST:END -->
 
 ## 🛠️ Stack
 
