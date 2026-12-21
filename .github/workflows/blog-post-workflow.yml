@@ -40,7 +40,7 @@ jobs:
         if: steps.primary.outcome == 'failure'
         uses: gautamkrishnar/blog-post-workflow@v1
         with:
-          feed_list: "https://api.velog.io/rss/@codingnanyong,https://medium.com/feed/@codingnanyong"
+          feed_list: "https://v2.velog.io/rss/codingnanyong,https://medium.com/feed/@codingnanyong"
           feed_names: "Velog,Medium"
           max_post_count: 5
           template: "$newline- **[$title]($url)** <sub>$feedName</sub>"
