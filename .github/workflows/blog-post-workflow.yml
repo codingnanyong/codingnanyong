@@ -21,35 +21,13 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-
-      - name: Fetch Velog and Medium feeds
-        id: primary
-        continue-on-error: true
-        uses: gautamkrishnar/blog-post-workflow@v1
         with:
-          feed_list: "https://v3.velog.io/rss/@codingnanyong,https://medium.com/feed/@codingnanyong"
-          feed_names: "Velog,Medium"
-          max_post_count: 5
-          template: "$newline- **[$title]($url)** <sub>$feedName</sub>"
-          retry_count: 2
-          retry_wait_time: 5
-          skip_commit: true
-          enable_keepalive: false
+          ref: main
 
-      - name: Retry with the alternate Velog endpoint
-        if: steps.primary.outcome == 'failure'
-        uses: gautamkrishnar/blog-post-workflow@v1
-        with:
-          feed_list: "https://v3.velog.io/rss/codingnanyong,https://medium.com/feed/@codingnanyong"
-          feed_names: "Velog,Medium"
-          max_post_count: 5
-          template: "$newline- **[$title]($url)** <sub>$feedName</sub>"
-          retry_count: 2
-          retry_wait_time: 5
-          skip_commit: true
-          enable_keepalive: false
+      - name: Update available feeds and retain unavailable feeds
+        run: python3 scripts/update_blog.py
 
-      - name: Publish the README after both feeds succeed
+      - name: Publish updated blog posts
         if: github.ref == 'refs/heads/main'
         run: |
           if git diff --quiet -- README.md; then
@@ -59,4 +37,5 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add -- README.md
           git commit -m 'Update latest blog posts'
+          git pull --rebase origin main
           git push origin HEAD:main

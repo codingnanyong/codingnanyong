@@ -36,11 +36,20 @@
 ## 📝 Latest Posts
 
 <!-- BLOG-POST-LIST:START -->
-- **[Codigdex #04 — Functions: Naming Behavior](https://medium.com/@codingnanyong/codigdex-04-functions-naming-behavior-5122747f5426?source=rss-f49d4fac340b------2)** <sub>Medium</sub>
-- **[코딩 도감 #04 — 함수, 동작에 이름을 붙이다](https://velog.io/@codingnanyong/%EC%BD%94%EB%94%A9-%EB%8F%84%EA%B0%90-04-%ED%95%A8%EC%88%98-%EB%8F%99%EC%9E%91%EC%97%90-%EC%9D%B4%EB%A6%84%EC%9D%84-%EB%B6%99%EC%9D%B4%EB%8B%A4)** <sub>Velog</sub>
-- **[Codigdex #04 — First Encounter with JavaScript: Giving Values a Name](https://medium.com/@codingnanyong/codigdex-04-first-encounter-with-javascript-giving-values-a-name-172aee102405?source=rss-f49d4fac340b------2)** <sub>Medium</sub>
-- **[코딩 도감 #04 — JavaScript 첫 조우, 값에 이름을 붙이다](https://velog.io/@codingnanyong/%EC%BD%94%EB%94%A9-%EB%8F%84%EA%B0%90-04-JavaScript-%EC%B2%AB-%EC%A1%B0%EC%9A%B0-%EA%B0%92%EC%97%90-%EC%9D%B4%EB%A6%84%EC%9D%84-%EB%B6%99%EC%9D%B4%EB%8B%A4)** <sub>Velog</sub>
-- **[Codigdex #03 — Accessibility: More Than One Way In](https://medium.com/@codingnanyong/codigdex-03-accessibility-more-than-one-way-in-c5093d842a35?source=rss-f49d4fac340b------2)** <sub>Medium</sub><!-- BLOG-POST-LIST:END -->
+
+### Velog
+
+- **[코딩 도감 #04 — 함수, 동작에 이름을 붙이다](https://velog.io/@codingnanyong/%EC%BD%94%EB%94%A9-%EB%8F%84%EA%B0%90-04-%ED%95%A8%EC%88%98-%EB%8F%99%EC%9E%91%EC%97%90-%EC%9D%B4%EB%A6%84%EC%9D%84-%EB%B6%99%EC%9D%B4%EB%8B%A4)**
+- **[코딩 도감 #04 — JavaScript 첫 조우, 값에 이름을 붙이다](https://velog.io/@codingnanyong/%EC%BD%94%EB%94%A9-%EB%8F%84%EA%B0%90-04-JavaScript-%EC%B2%AB-%EC%A1%B0%EC%9A%B0-%EA%B0%92%EC%97%90-%EC%9D%B4%EB%A6%84%EC%9D%84-%EB%B6%99%EC%9D%B4%EB%8B%A4)**
+- **[코딩 도감 #03 — 접근성, 같은 페이지에 닿는 여러 길](https://velog.io/@codingnanyong/%EC%BD%94%EB%94%A9-%EB%8F%84%EA%B0%90-03-%EC%A0%91%EA%B7%BC%EC%84%B1-%EA%B0%99%EC%9D%80-%ED%8E%98%EC%9D%B4%EC%A7%80%EC%97%90-%EB%8B%BF%EB%8A%94-%EC%97%AC%EB%9F%AC-%EA%B8%B8)**
+
+### Medium
+
+- **[Codigdex #04 — Functions: Naming Behavior](https://medium.com/@codingnanyong/codigdex-04-functions-naming-behavior-5122747f5426?source=rss-f49d4fac340b------2)**
+- **[Codigdex #04 — First Encounter with JavaScript: Giving Values a Name](https://medium.com/@codingnanyong/codigdex-04-first-encounter-with-javascript-giving-values-a-name-172aee102405?source=rss-f49d4fac340b------2)**
+- **[Codigdex #03 — Accessibility: More Than One Way In](https://medium.com/@codingnanyong/codigdex-03-accessibility-more-than-one-way-in-c5093d842a35?source=rss-f49d4fac340b------2)**
+
+<!-- BLOG-POST-LIST:END -->
 
 ## 🛠️ Stack
 

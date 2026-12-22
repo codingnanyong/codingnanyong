@@ -30,6 +30,16 @@ Thank you for your interest in contributing to this project. This document provi
 - Update README when adding new features or configuration
 - Document environment variables and configuration options
 
+## Blog post automation
+
+`python3 scripts/update_blog.py` updates the README with up to three posts per
+blog. It uses only the Python standard library. A failed feed keeps its previous
+posts while the other feed can update. If both feeds fail, the README stays
+unchanged and the command exits with an error. GitHub Actions reports feed status
+in its run summary; retained posts may be stale until the provider recovers.
+
+Run the regression tests with `python3 -m unittest discover -s tests -v`.
+
 ## Questions?
 
 - Open a Discussion for general questions
